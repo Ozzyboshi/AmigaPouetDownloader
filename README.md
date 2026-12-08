@@ -36,7 +36,7 @@ The script can also download straight from the Amiga with [bebboget](https://ami
 
 No PC needed, but the encryption is heavy for our old CPUs: expect about 5 kB/s on a 68000 and 30-50 kB/s on a 68020. If a proxy is configured too, the script retries any download bebboget fails with wget through the proxy.
 
-The floppy and the *amiga/c* directory carry a modified bebboget 1.11 that also handles servers asking for a TLS 1.3 HelloRetryRequest or NIST curve key exchange, such as files.scene.org, which the Aminet release cannot download from. Its source is at https://github.com/Ozzyboshi/bebboget/tree/tls13-hrr-nist-ecdhe; licenses for it and for wget are in *amiga/licenses*.
+The floppy and the *amiga/c* directory carry a modified bebboget 1.11 that also handles servers asking for a TLS 1.3 HelloRetryRequest or NIST curve key exchange, such as files.scene.org, and servers with an ECDSA certificate that only speak TLS 1.2, such as the mirrors files.scene.org redirects downloads to. The Aminet release cannot download from either. Its source is at https://github.com/Ozzyboshi/bebboget/tree/ecdhe-ecdsa; licenses for it and for wget are in *amiga/licenses*.
 
 The download method is chosen with the *pouetfetcher* environment variable: *wget* (the default) or *bebboget*. The installer asks for it and preselects bebboget on 68020 or better.
 
