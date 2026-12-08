@@ -249,7 +249,7 @@ if (MyReturnCode = 0) then
 
       sceneorg = substr(pickstripped,1,29)
       if sceneorg == 'https://files.scene.org/view/' THEN DO
-        sceneorg2 = substr(pickstripped,29)
+        sceneorg2 = substr(pickstripped,30)
         SAY 'Scene is 'sceneorg
         SAY 'Scene 2 is 'sceneorg2
         pickstripped  = 'https://files.scene.org/get/'sceneorg2
